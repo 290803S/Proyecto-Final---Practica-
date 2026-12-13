@@ -29,3 +29,16 @@ def variacion(tabla_final):
     ax.set(title="Variación del costo en soles en el último año (rojo = se encareció)",
            xlabel="Variación (%)", ylabel="Moneda")
     plt.savefig(SALIDA / "2_variacion.png", dpi=120, bbox_inches="tight")
+
+
+def inflacion_vs_volatilidad(tabla_final):
+    """Dispersión: ¿los países con más inflación tienen monedas más inestables?"""
+    ax = tabla_final.plot.scatter(x="inflacion", y="volatilidad_semanal_pct", s=80, figsize=(8, 5))
+    for _, fila in tabla_final.iterrows():
+        # BRL y COP quedan casi en el mismo punto: la etiqueta de BRL va a la izquierda
+        desplazamiento = (-32, 4) if fila["moneda"] == "BRL" else (6, 4)
+        ax.annotate(fila["moneda"], (fila["inflacion"], fila["volatilidad_semanal_pct"]),
+                    textcoords="offset points", xytext=desplazamiento)
+    ax.set(title="Inflación del país vs. volatilidad de su moneda",
+           xlabel="Inflación anual del país (%)", ylabel="Volatilidad semanal frente al sol (%)")
+    plt.savefig(SALIDA / "3_inflacion_vs_volatilidad.png", dpi=120, bbox_inches="tight")
