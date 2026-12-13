@@ -10,3 +10,10 @@ def tabla_tipos_de_cambio(datos):
     df["fecha"] = pd.to_datetime(df["date"])
     df["soles"] = 1 / df["rate"]          # transformación: la API da monedas por sol; lo invertimos
     return df.pivot(index="fecha", columns="quote", values="soles")
+
+
+def tabla_indicador(datos, nombre):
+    """Tabla país -> valor del indicador del Banco Mundial (con su año)."""
+    df = pd.json_normalize(datos)[["countryiso3code", "country.value", "date", "value"]]
+    df.columns = ["iso3", "pais", f"anio_{nombre}", nombre]
+    return df.dropna(subset=[nombre])
