@@ -69,6 +69,18 @@ def tipos_de_cambio(monedas, desde, hasta):
     return datos
 
 
+def indicador_pais(paises, indicador):
+    """Banco Mundial: último valor disponible de un indicador para varios países."""
+    respaldo = RESPALDO / f"banco_mundial_{indicador}.json"
+    datos = consultar("Banco Mundial", f"https://api.worldbank.org/v2/country/{';'.join(paises)}/indicator/{indicador}",
+                      {"format": "json", "mrnev": 1}, respaldo)   # mrnev=1: el valor más reciente que no esté vacío
+    # La respuesta correcta es [información de páginas, [filas]]; si hay error, solo trae un mensaje
+    if len(datos) < 2 or not datos[1]:
+        raise ValueError(f"El Banco Mundial no tiene datos de {indicador}")
+    guardar(datos, respaldo)
+    return datos[1]
+
+
 def guardar(datos, archivo):
     """Guarda la respuesta ya validada; así nunca se guarda un error como respaldo."""
     archivo.write_text(json.dumps(datos, indent=1, ensure_ascii=False), encoding="utf-8")
