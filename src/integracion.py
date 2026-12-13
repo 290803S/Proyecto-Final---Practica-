@@ -19,3 +19,12 @@ def resumen_monedas(tabla):
         "margen_sugerido_pct": (tabla.pct_change(4, fill_method=None) * 100).max(),
     })
     return resumen.rename_axis("moneda").reset_index()
+
+
+def integrar(resumen, inflacion, pib):
+    """Une cada moneda con la inflación y el PIB per cápita de su país (merge por ISO3).
+    validate="1:1" detiene el programa si un país aparece repetido."""
+    tabla = resumen.assign(iso3=resumen["moneda"].map(PAIS_DE_MONEDA))
+    tabla = tabla.merge(inflacion, on="iso3", how="left", validate="1:1")
+    tabla = tabla.merge(pib.drop(columns="pais"), on="iso3", how="left", validate="1:1")
+    return tabla.sort_values("volatilidad_semanal_pct")
