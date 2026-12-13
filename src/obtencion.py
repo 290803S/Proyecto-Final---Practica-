@@ -49,3 +49,26 @@ def consultar(fuente, url, parametros=None, respaldo=None):
     if not datos:
         raise ValueError(f"{fuente} devolvió una respuesta vacía")
     return datos
+
+
+def tipos_de_cambio(monedas, desde, hasta):
+    """Frankfurter: cuántas unidades de cada moneda compra 1 sol (PEN), semana a semana."""
+    # Parámetros inválidos: expresión regular para códigos de moneda (3 letras) y fechas
+    if not all(re.fullmatch(r"[A-Z]{3}", m) for m in monedas):
+        raise ValueError(f"Código de moneda inválido en {monedas}")
+    if not all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", f) for f in (desde, hasta)):
+        raise ValueError("Las fechas deben tener el formato AAAA-MM-DD")
+
+    respaldo = RESPALDO / "frankfurter.json"
+    datos = consultar("Frankfurter", "https://api.frankfurter.dev/v2/rates",
+                      {"base": "PEN", "quotes": ",".join(monedas), "from": desde, "to": hasta, "group": "week"},
+                      respaldo)
+    if not isinstance(datos, list) or "rate" not in datos[0]:          # estructura inesperada
+        raise ValueError("Frankfurter devolvió una estructura inesperada")
+    guardar(datos, respaldo)
+    return datos
+
+
+def guardar(datos, archivo):
+    """Guarda la respuesta ya validada; así nunca se guarda un error como respaldo."""
+    archivo.write_text(json.dumps(datos, indent=1, ensure_ascii=False), encoding="utf-8")
