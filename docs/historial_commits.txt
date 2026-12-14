@@ -1,0 +1,30 @@
+*   511c333 Carlosacee 2026-12-13 Merge pull request #3 from 290803S/feature/procesamiento
+|\  
+| * 608e82e Carlos Carpio 2026-12-13 Agrega reporte técnico
+| * 8dbc6ff Carlos Carpio 2026-12-13 Agrega una tabla e indicadores del banco mundial con json_normalize
+| * a76069d Carlos Carpio 2026-12-13 Convierte tasas a soles por moneda y arma la tabla semanal con pivot
+| * 7a4e728 Carlos Carpio 2026-12-13 Agrego la selección y limpieza de tipos de cambio con pandas
+* |   ba246d4 Frdiazb 2026-12-13 Merge pull request #4 from 290803S/feature/integracion
+|\ \  
+| * | c3f2fef Frdiazb 2026-12-13 Agregando bitacora de uso de IA generativa
+| * | 17724f2 Frdiazb 2026-12-13 Uniendo indicadoresde monedas con inflacion y PIB por pais
+| * | 07756d4 Frdiazb 2026-12-13 agregando volatilidad semanal y margen sugerido por moneda
+| * | 0915a31 Frdiazb 2026-12-13 Agregando relacion moneda-pais variacion anual en soles
+| |/  
+* |   ef7fb09 jchest771-stack 2026-12-13 Merge pull request #2 from 290803S/feature/graficos
+|\ \  
+| |/  
+|/|   
+| * 9b199ae Victor Chavez 2026-12-13 Agrega documentacion de resultados y guia de sustentacion
+| * aab8616 Victor Chavez 2026-12-13 Agrega notebook principal para ejecutar el proyecto completo
+| * 14e6423 Victor Chavez 2026-12-13 Agrega grafico de dispersion de inflacion y volatilidad
+| * fbeb7e1 Victor Chavez 2026-12-13 Agrega grafico de barras de variacion anual por moneda
+| * 21219f6 Victor Chavez 2026-12-13 Agrega grafico de lineas con indice base 100
+|/  
+*   8d9d3ac Sergio 2026-12-12 Merge pull request #1 from 290803S/feature/obtencion
+|\  
+| * 94c6c66 Sergio 2026-12-12 Agrega consulta al Banco Mundial y datos de respaldo
+| * 7ff5785 Sergio 2026-12-12 Agrega consulta a Frankfurter con validación por regex y respaldo
+| * cc6562c Sergio 2026-12-12 Agrega función consultar con manejo de errores y registro de fuentes
+|/  
+* 7b86eb7 Sergio 2026-12-12 Inicializa proyecto con README, dependencias y .gitignore

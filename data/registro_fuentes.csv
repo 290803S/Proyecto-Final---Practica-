@@ -1,0 +1,7 @@
+fecha_consulta,fuente,url,parametros,estado,condiciones
+2026-12-13T21:47:43,Frankfurter,https://api.frankfurter.dev/v2/rates,"{'base': 'PEN', 'quotes': 'USD,CNY,EUR,BRL,MXN,CLP,COP', 'from': '2025-12-01', 'to': '2026-12-11', 'group': 'week'}",200,"Gratis, sin clave ni límite de consultas; tasas de referencia de bancos centrales"
+2026-12-13T21:47:44,Banco Mundial,https://api.worldbank.org/v2/country/USA;CHN;EMU;BRA;MEX;CHL;COL;PER/indicator/FP.CPI.TOTL.ZG,"{'format': 'json', 'mrnev': 1}",200,"Gratis, sin clave; licencia CC BY 4.0 (citar al Banco Mundial)"
+2026-12-13T21:47:44,Banco Mundial,https://api.worldbank.org/v2/country/USA;CHN;EMU;BRA;MEX;CHL;COL;PER/indicator/NY.GDP.PCAP.CD,"{'format': 'json', 'mrnev': 1}",200,"Gratis, sin clave; licencia CC BY 4.0 (citar al Banco Mundial)"
+2026-12-13T21:47:45,Banco Mundial,https://api.worldbank.org/v2/country/PER/indicator/NO.EXISTE,"{'format': 'json', 'mrnev': 1}",200,"Gratis, sin clave; licencia CC BY 4.0 (citar al Banco Mundial)"
+2026-12-13T21:47:46,Frankfurter,https://api.frankfurter.dev/v2/no-existe,,404,"Gratis, sin clave ni límite de consultas; tasas de referencia de bancos centrales"
+2026-12-13T21:47:46,Prueba,https://api.no-existe-unalm.dev/datos,,ERROR: ConnectionError,

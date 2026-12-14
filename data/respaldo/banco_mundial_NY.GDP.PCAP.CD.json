@@ -20,7 +20,6 @@
    "countryiso3code": "BRA",
    "date": "2025",
    "value": 10713.2856869511,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -36,7 +35,6 @@
    "countryiso3code": "CHL",
    "date": "2025",
    "value": 17994.5911957485,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -52,7 +50,6 @@
    "countryiso3code": "CHN",
    "date": "2025",
    "value": 13861.970224368,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -68,7 +65,6 @@
    "countryiso3code": "COL",
    "date": "2025",
    "value": 8561.62091854449,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -84,7 +80,6 @@
    "countryiso3code": "EMU",
    "date": "2025",
    "value": 50214.0783015992,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -100,7 +95,6 @@
    "countryiso3code": "MEX",
    "date": "2025",
    "value": 13889.2339628708,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -116,7 +110,6 @@
    "countryiso3code": "PER",
    "date": "2025",
    "value": 9684.41170314988,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   },
@@ -132,7 +125,6 @@
    "countryiso3code": "USA",
    "date": "2025",
    "value": 90026.5163005744,
-   "unit": "",
    "obs_status": "",
    "decimal": 1
   }
