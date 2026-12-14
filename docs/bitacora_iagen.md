@@ -21,7 +21,7 @@ La IA se usó como apoyo para proponer alternativas, revisar errores y mejorar l
 ## Reflexión sobre autoría y responsabilidad
 _(Cada integrante escribe 2 o 3 líneas con sus palabras: qué decidió, qué parte puede explicar sin ayuda y por qué el grupo asume la responsabilidad del trabajo.)_
 
-- **Sergio:**
+- **Sergio:**  Decidí el tema, las fuentes y la organización del repositorio, y puedo explicar el módulo de obtención. Usé la IA como apoyo, pero comprobé que todo funcionara en mi computadora con datos reales antes de entregarlo.
 - **Carlos:**
 - **Francisco:**
 - **Javier:**
