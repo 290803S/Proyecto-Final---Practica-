@@ -24,4 +24,4 @@ _(Cada integrante escribe 2 o 3 líneas con sus palabras: qué decidió, qué pa
 - **Sergio:**  Decidí el tema, las fuentes y la organización del repositorio, y puedo explicar el módulo de obtención. Usé la IA como apoyo, pero comprobé que todo funcionara en mi computadora con datos reales antes de entregarlo.
 - **Carlos:**
 - **Francisco:**
-- **Javier:**
+- **Javier:**  Me encargué de los gráficos, la interpretación de resultados y el notebook principal. Utilicé la IA para resolver algunas dudas y aprendí a trabajar colaborativamente con GitHub y a comunicar resultados estadísticos.
