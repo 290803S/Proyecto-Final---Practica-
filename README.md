@@ -1,7 +1,7 @@
 # ¿En qué moneda conviene importar?
 ### Tipo de cambio y perfil de países para presupuestar compras desde el Perú
 
-*Lenguaje de Programación II · UNALM · 2026-II · Grupo X*
+*Lenguaje de Programación II · UNALM · 2026-II · Grupo 1*
 
 | Integrante | Responsabilidad | Archivo principal |
 |---|---|---|

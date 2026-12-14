@@ -1,5 +1,5 @@
 # Bitácora de uso de IA generativa
-**Herramienta:** Claude (Anthropic) · **Periodo:** diciembre 2026 · **Grupo X:** Sergio, Carlos, Francisco y Javier
+**Herramienta:** Claude (Anthropic) · **Periodo:** diciembre 2026 · **Grupo 1:** Sergio, Carlos, Francisco y Javier
 
 La IA se usó como apoyo para proponer alternativas, revisar errores y mejorar la documentación. Todas las cifras se verificaron con los datos reales de las APIs y cada integrante revisó el módulo a su cargo.
 

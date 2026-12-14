@@ -1,5 +1,5 @@
 # Reporte técnico
-**¿En qué moneda conviene importar? Tipo de cambio y perfil de países** · Grupo X: Sergio, Carlos, Francisco y Javier · LP2 2026-II
+**¿En qué moneda conviene importar? Tipo de cambio y perfil de países** · Grupo 1: Sergio, Carlos, Francisco y Javier · LP2 2026-II
 
 ## 1. Objetivo
 Ayudar al área de compras de una pyme importadora a decidir en qué monedas comprar y cuánto margen cambiario presupuestar.
